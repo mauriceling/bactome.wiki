@@ -1,8 +1,10 @@
-
-
-## Contents
+Bactome started off as a collection of tools for my study of bacteria, archaebacteria, and complex taxons. Bactome is similar to [COPADS](https://github.com/mauriceling/copads/wiki) in the sense that it is a loose repository of bioinformatics analysis scripts, which may not make sense. Nevertheless, my team and myself develop these tools as and when our project requires. Hopefully, they can be of some use to others.
 
 ## Manual Pages
 
 ## Licence
-Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes.
+Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes only.
+
+## Publications
+1. Lee, CH, Lee, KC, Oon, JSH, Ling, MHT. 2010. Bactome, I: Python in DNA Fingerprinting. In: Peer-Reviewed Articles from PyCon Asia-Pacific 2010. The Python Papers 5(3):6.
+1. Ling, MHT. 2011. Bactome II: Analyzing Gene List for Gene Ontology Over-Representation. The Python Papers Source Codes 3: 3.
