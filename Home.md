@@ -1,6 +1,7 @@
 Bactome started off as a collection of tools for my study of bacteria, archaebacteria, and complex taxons. Bactome is similar to [COPADS](https://github.com/mauriceling/copads/wiki) in the sense that it is a loose repository of bioinformatics analysis scripts, which may not make sense. Nevertheless, my team and myself develop these tools as and when our project requires. Hopefully, they can be of some use to others.
 
 ## Manual Pages
+[[OLIgonucleotide Variable Expression Ranker (OLIVER)]] - A set of tools for identifying suitable reference (invariant) genes from large transcriptome datasets.
 
 ## Licence
 Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes only.
