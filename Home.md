@@ -1,11 +1,12 @@
 Bactome started off as a collection of tools for my study of bacteria, archaebacteria, and complex taxons. Bactome is similar to [COPADS](https://github.com/mauriceling/copads/wiki) in the sense that it is a loose repository of bioinformatics analysis scripts, which may not make sense. Nevertheless, my team and myself develop these tools as and when our project requires. Hopefully, they can be of some use to others.
 
 ## Manual Pages
-1. [[Codon Usage Analysis]]
-1. [[GC Percentage Analysis]]
-1. [[Genbank File Processor]]
-1. [[Gene Ontology Overexpression]]
-1. [[OLIgonucleotide Variable Expression Ranker (OLIVER)]] - A set of tools for identifying suitable reference (invariant) genes from large transcriptome datasets.
+1. [[Codon Usage Analysis]] - Analyzing codon usage bias and amino acid usage bias.
+1. [[GC Percentage Analysis]] - Analyzing %GC in Genbank record(s).
+1. [[Genbank File Processor]] - Generating feature maps of Genbank record(s).
+1. [[Gene Ontology Over-representation]] - Analyzing gene list for Gene Ontology over-representation.
+1. [[OLIgonucleotide Variable Expression Ranker (OLIVER)]] - Identifying suitable reference (invariant) genes from large transcriptome datasets.
+1. [[Random Sequence Generator]] - Generating sets of random sequences.
 
 ## Licence
 Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes only.
