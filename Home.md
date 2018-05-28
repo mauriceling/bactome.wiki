@@ -2,6 +2,7 @@ Bactome started off as a collection of tools for my study of bacteria, archaebac
 
 ## Manual Pages
 1. [[Codon Usage Analysis]] - Analyzing codon usage bias and amino acid usage bias.
+1. [[File Splitter]] - Splitting large text file by number of lines.
 1. [[GC Percentage Analysis]] - Analyzing %GC in Genbank record(s).
 1. [[Genbank File Processor]] - Generating feature maps of Genbank record(s).
 1. [[Gene Ontology Over-representation]] - Analyzing gene list for Gene Ontology over-representation.
