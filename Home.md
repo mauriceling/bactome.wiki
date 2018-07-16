@@ -1,7 +1,7 @@
 Bactome started off as a collection of tools for my study of bacteria, archaebacteria, and complex taxons. Bactome is similar to [COPADS](https://github.com/mauriceling/copads/wiki) in the sense that it is a loose repository of bioinformatics analysis scripts, which may not make sense. Nevertheless, my team and myself develop these tools as and when our project requires. Hopefully, they can be of some use to others.
 
 ## Manual Pages
-1. [[Codon Usage Analysis]] - Analyzing codon usage bias and amino acid usage bias.
+1. [[Sequence Properties]] - Analyzing sequences; such as, codon usage bias, amino acid usage bias, peptide properties, etc.
 1. [[File Splitter]] - Splitting large text file by number of lines.
 1. [[GC Percentage Analysis]] - Analyzing %GC in Genbank record(s).
 1. [[Genbank File Processor]] - Generating feature maps of Genbank record(s).
