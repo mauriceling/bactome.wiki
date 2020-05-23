@@ -13,6 +13,7 @@ Bactome started off as a collection of tools for my study of bacteria, archaebac
 Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes only.
 
 ## Publications
+1. Ling, MHT. 2020. SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis. Acta Scientific Microbiology 3(6): 103-106.
 1. Ling MHT. 2018. RANDOMSEQ: Python Command‒line Random Sequence Generator. MOJ Proteomics & Bioinformatics 7(4):206‒208.
 1. Chan, OYW, Keng, BMH, Ling, MHT. 2014. Bactome III: OLIgonucleotide Variable Expression Ranker (OLIVER) 1.0, Tool for Identifying Suitable Reference (Invariant) Genes from Large Microarray Datasets. The Python Papers Source Codes 6: 2.
 1. Chan, OYW, Keng, BMH, Ling, MHT. 2014. Correlation and Variation Based Method for Reference Genes Identification from Large Datasets. Electronic Physician 6(1): 719-727.
