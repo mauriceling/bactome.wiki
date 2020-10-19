@@ -13,6 +13,7 @@ Bactome started off as a collection of tools for my study of bacteria, archaebac
 Bactome is licensed under [GNU General Public Licence version 3](https://github.com/mauriceling/bactome/blob/master/license.txt) for academic and non-commercial purposes only.
 
 ## Publications
+1. Liu, TT, Ling, MHT. 2020. BactClass: Simplifying the Use of Machine Learning in Biology and Medicine. Acta Scientific Medical Sciences 4(11): 43-47.
 1. Ling, MHT. 2020. SeqProperties: A Python Command-Line Tool for Basic Sequence Analysis. Acta Scientific Microbiology 3(6): 103-106.
 1. Ling, MHT. 2019. Island: A Simple Forward Simulation Tool for Population Genetics. Acta Scientific Computer Sciences 1(2): 20-22.
 1. Ling MHT. 2018. RANDOMSEQ: Python Command‒line Random Sequence Generator. MOJ Proteomics & Bioinformatics 7(4):206‒208.
