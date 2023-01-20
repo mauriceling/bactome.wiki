@@ -1,3 +1,5 @@
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/mauriceling/bactome/)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/mauriceling/bactome/)
+
 Bactome started off as a collection of tools for my study of bacteria, archaebacteria, and complex taxons. Bactome is similar to [COPADS](https://github.com/mauriceling/copads/wiki) in the sense that it is a loose repository of bioinformatics analysis scripts, which may not make sense. Nevertheless, my team and myself develop these tools as and when our project requires. Hopefully, they can be of some use to others.
 
 ## Manual Pages
